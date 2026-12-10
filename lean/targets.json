@@ -24,6 +24,30 @@
           "value": "同一个有限递推给出十四类模式关于排列长度和出现次数的完整分布，并计入跨越可分排列两个块的出现。"
         }
       },
+      "review": {
+        "boundary_cases": "Size zero gives zero on both sides for every count. At size one the singleton initializes the unit coefficient for count zero and both proper-cut sums are empty.",
+        "correspondence": {
+          "conclusion": "A single pair of signed histograms satisfies the step at every length and vector and gives equality with each literal occurrence coefficient for every listed mask and all natural sizes and counts.",
+          "correspondence": "The frozen English manuscript and decoded bilingual requests use the same masks, occurrence statistic and recurrence as Lean. An exact finite coefficient enumeration determines the full ordinary marginal series.",
+          "definitions": "The paper defines mesh occurrences, both block sums and nonempty separable permutations on pp. 2–3. Lean uses finite permutations, rank-indexed cells, bounded marking states and exact readout fibers.",
+          "hypotheses": "Hosts have positive length and avoid the classical patterns 2413 and 3142. Each representative is increasing, with the listed cells required to be empty of other points.",
+          "reviewer": "site-review-d-qIDD45KXou7lKlLtvQ6r8GQpnG-_ElVynVBLjkje0",
+          "scope": "The problem comprises the fourteen independently enumerable marginal distributions from Tables 3–5. Its formal solution enumerates every coefficient by a finite recurrence and the fixed declaration also covers S105.",
+          "source_statement": "The final sentence of Section 5 on p. 35 of arXiv:2610.08865v1 and the abstract on p. 1 ask for the fourteen classes missing enumeration references. Section 4 on p. 16 specifies the increasing representative."
+        },
+        "dependencies": "Mathlib supplies the types and operations of the frozen target. The solution fixes TrureTuring at 1161e97e2525bf5f234321685d4420c8c52f30a4 and uses signedHistogram.eq_def and GaoConcreteMarkingStates.gaoCoefficient_eq_literal.",
+        "domains": "Length, count and vector entries are natural numbers. Mark degree runs from zero through two. A proper cut separates two positive sizes, each with its bounded finite vector domain.",
+        "evidence": {
+          "audit_sha256": "4b4dfe06c9dd27c82337645053987c0df437031a88906e64b3cf52c3d9995a46",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f6e4d69dc5736cf9315cc814d341f9880ecb941c294f31f98df3558f3ab2b453"
+        },
+        "nonvacuity": "All fourteen representatives are present, including the unshaded S8. For each representative the singleton is a separable host with zero occurrences.",
+        "preparer": "site-publication-4db7472369dc4ed982c4f82a3477a37661958159",
+        "reviewer": "site-review-d-qIDD45KXou7lKlLtvQ6r8GQpnG-_ElVynVBLjkje0",
+        "source_sha256": "c16573e9b951f9624d9f5a325c3957b000bd7a120e764cdfa7b4d7fee5685048",
+        "target_digest": "8caac788f27bd9de73810de2c9339ede8417d3bc0b029b66c909c4c9894faf07"
+      },
       "source": {
         "authors": [
           "Alice L. L. Gao",
@@ -37,7 +61,7 @@
         "revision": "4db7472369dc4ed982c4f82a3477a37661958159",
         "sha256": "c16573e9b951f9624d9f5a325c3957b000bd7a120e764cdfa7b4d7fee5685048"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8caac788f27bd9de73810de2c9339ede8417d3bc0b029b66c909c4c9894faf07"
     }
   }

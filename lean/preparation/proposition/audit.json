@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The avoidance predicates hold at length zero. The literal coefficient excludes that host by an explicit zero branch.",
+      "clause": "separable-hosts",
+      "conclusion": "For each positive length the counting fiber uses the separable avoiders from the definition on page 3.",
+      "definitions": "The two zero-based permutations are the patterns 2413 and 3142. Avoids excludes containment of each.",
+      "dependencies": "Mathlib provides finite permutations and order embeddings. The equivalence between separability and the two avoidances is stated on paper page 3.",
+      "hypotheses": "Positive length is imposed at the counting fiber. At each such length the host is any permutation avoiding both classical patterns.",
+      "nonvacuity": "The unique length-one permutation avoids both four-point patterns and belongs to every representative’s zero-occurrence fiber.",
+      "quantifiers": "At each length the classical containment predicate ranges over order embeddings of the four pattern positions and checks the relative value order of all pairs.",
+      "scope_and_credit": "Gao, Kitaev, Li and Li state the positive-length avoidance class convention in the cited paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one the pair count is zero. At length two the shading constraint holds for the pair of both positions.",
+      "clause": "mesh-occurrence",
+      "conclusion": "The filtered product cardinality counts exactly the valid pairs, each pair once, with all shaded cells empty of the remaining points.",
+      "definitions": "The cell coordinates count selected positions strictly to the left and selected values strictly below. These are the position and value axes in the paper.",
+      "dependencies": "Page 2 gives the order-isomorphism and empty shaded-region conditions. Lean writes these for a two-point increasing pattern.",
+      "hypotheses": "The selected values are strictly increasing. The cell of each unselected point is outside the mask R.",
+      "nonvacuity": "In the host 12 the sole pair is eligible for every mask. In 21 no pair satisfies the increasing condition.",
+      "quantifiers": "The selected positions i and j range over Fin n with i strictly less than j. The shading constraint applies to every r distinct from both.",
+      "scope_and_credit": "The clause specializes the original authors’ mesh-occurrence definition to the representative 12 from Section 4.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "S8 is the empty mask. S105 uses (1,0) and (1,1) and is covered by the same universal coefficient theorem.",
+      "clause": "representative-frames",
+      "conclusion": "The bilingual mask table and Lean list agree on all fourteen representatives and the dossier transcribes the same cell sets.",
+      "definitions": "Each frame contributes the increasing panel in its first pair. Each pair of shade digits gives position rank followed by value rank.",
+      "dependencies": "Section 3.1 establishes the intra-frame symmetries. Section 4 chooses the first pair’s increasing pattern. The pinned dossier transcribes the shadings.",
+      "hypotheses": "The missing enumeration references occur in five frames of Table 3, one of Table 4 and eight of Table 5. Table 6 cites Theorems 8 and 9.",
+      "nonvacuity": "The fourteen labels are distinct, and S8 and S105 define valid occurrence statistics on nonempty separable permutations.",
+      "quantifiers": "The coefficient assertion ranges over every member of the fixed fourteen-entry list, using the mask of that member.",
+      "scope_and_credit": "The paper supplies the frames. The TrureTuring result ranges over all finite masks, including S105, which has an additional literature derivation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The literal coefficient vanishes at length zero for every k. At positive length, counts above the number of pairs give empty fibers.",
+      "clause": "literal-coefficient",
+      "conclusion": "The right side of the frozen equality is the literal coefficient, in the marginal series convention illustrated in Theorem 10.",
+      "definitions": "The cardinality of the occurrence-count fiber is the coefficient of x to the host length and t to the occurrence count.",
+      "dependencies": "The Lean definition uses Nat.card of a finite permutation subtype. Pages 3 and 16 supply the positive-size and exponent conventions.",
+      "hypotheses": "At positive length the host is an avoider of the two forbidden patterns, and membership in the fiber requires exact equality of the occurrence count.",
+      "nonvacuity": "The positive-size series has a unit coefficient at length one and count zero, from the unique singleton host.",
+      "quantifiers": "For every natural length and count and each listed mask, the fiber consists of hosts having exactly that many occurrences.",
+      "scope_and_credit": "This coefficient uses the original paper’s marginal statistic on each representative and the source convention for the empty host.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The nonempty zero-mark state occupies only (0,0). For d greater than n the binomial mass and all entries of degree d are zero.",
+      "clause": "marking-domain",
+      "conclusion": "Domain enumerates exactly the stated finite vector set at positive length. Coefficient uses an empty domain at zero.",
+      "definitions": "The state contains the number of marks up to two, their order when there are two and the occupied cells of the unmarked points.",
+      "dependencies": "State, degree and occupied fix the grading. Domain enumerates bounded components and filters them by the three binomial totals.",
+      "hypotheses": "A degree-d component is bounded by n choose d, since its degree mass is n choose d and all components are nonnegative.",
+      "nonvacuity": "At size one the initial vector has one zero-mark state and one marked singleton, so the domain contains it.",
+      "quantifiers": "At positive n, the vector domain constrains each of the three mark-degree totals and uses natural counts at every state.",
+      "scope_and_credit": "The marking space implements the TrureTuring coefficient recurrence for the enumeration problem posed in Section 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pairs with more than two marks contribute zero. Two unmarked blocks preserve the unique occupied cell (0,0).",
+      "clause": "sum-transition",
+      "conclusion": "For each output component, convolve sums the product of the child counts over precisely the state pairs that produce it.",
+      "definitions": "The direct sum shifts the right cells by (a,a). The skew sum shifts the left cells by (0,b) and the right cells by (a,0). The supports are united.",
+      "dependencies": "Page 3 defines the block operations. Lean uses false for direct and true for skew and adds the corresponding grid offsets.",
+      "hypotheses": "The blocks in a proper cut have positive length. Two marks in one block keep their relative order, and split marks follow the sum sign.",
+      "nonvacuity": "Two fully marked singleton blocks give an increasing pair in the direct sum and a decreasing pair in the skew sum, each with empty support.",
+      "quantifiers": "The transition takes both signs and all child state pairs with at most two total marks. Convolution sums over both finite input state sets.",
+      "scope_and_credit": "The paper gives the host operations. TrureTuring’s marking construction transports the states and their counts across the two operations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The cut sum is empty for lengths zero and one. The singleton contributes only at size one. The coefficient sum at size zero is empty.",
+      "clause": "histogram-step",
+      "conclusion": "The convolution test selects exactly the output z. The coefficient sums total histogram entries whose readout equals the prescribed k.",
+      "definitions": "Singleton, total, signedStep, readout and coefficient are D, H, the signed recurrence, L_R and B_R, respectively.",
+      "dependencies": "Both arguments of the proper-cut recurrence have smaller sizes. The recorded upstream signedHistogram equation gives the matching step.",
+      "hypotheses": "A proper cut has two positive sizes. The left factor uses the singleton or the opposite sign, and the right factor uses the total.",
+      "nonvacuity": "The initial vector contributes one at size one and its two-mark mass is zero, giving the unit coefficient for k equal to zero.",
+      "quantifiers": "The signed equation uses each sign, all natural lengths and all output vectors. The coefficient readout sums over the domain of its specified length.",
+      "scope_and_credit": "The fixed upstream recurrence enumerates every marginal coefficient of the paper’s representatives, without any length bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For every k, both coefficients are zero at length zero. At positive length k equal to zero counts the avoiders of the representative.",
+      "clause": "shared-witness-and-equality",
+      "conclusion": "The target asks for existence of the shared histogram and equality of every computed coefficient with its literal occurrence-fiber cardinality.",
+      "definitions": "The Boolean slices are H_+ and H_-. The recurrence coefficient and the literal coefficient refer to the identical mask, length and count.",
+      "dependencies": "The solution uses the defining equation of signedHistogram and the recorded finite-mask theorem GaoConcreteMarkingStates.gaoCoefficient_eq_literal.",
+      "hypotheses": "The witness satisfies signedStep for each sign and every output vector. Each representative in the list is subject to the coefficient equation.",
+      "nonvacuity": "The statement covers all positive sizes and includes the singleton coefficient for every representative at n equal to one and k equal to zero.",
+      "quantifiers": "One histogram function is existentially quantified before the universal recurrence and every representative, natural length and natural count.",
+      "scope_and_credit": "Gao, Kitaev, Li and Li asked for the distributions. The pinned TrureTuring theorem supplies the finite coefficient recurrence, including S105.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f6e4d69dc5736cf9315cc814d341f9880ecb941c294f31f98df3558f3ab2b453",
+  "repository": "lean4human/L4H-20261210-092553-00E1-GaoKitaevLiLiSeparableMeshDistributions",
+  "reviewer_operation": "site-review-d-qIDD45KXou7lKlLtvQ6r8GQpnG-_ElVynVBLjkje0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The last sentence of Section 5 and the abstract pose the fourteen marginal enumerations. The five blank-reference frames in Table 3, one in Table 4 and eight in Table 5 exhaust the request. Table 6 cites Theorems 8 and 9. Section 3.1 shows that each frame shares a marginal distribution and Section 4 chooses its first increasing representative. The anchored clauses cover the positive-size host, mesh occurrence, all masks, literal coefficients, vector domain, both sum operations, the recurrence and its shared existential witness.",
+  "source_digest": "c16573e9b951f9624d9f5a325c3957b000bd7a120e764cdfa7b4d7fee5685048",
+  "target_id": "proposition"
+}

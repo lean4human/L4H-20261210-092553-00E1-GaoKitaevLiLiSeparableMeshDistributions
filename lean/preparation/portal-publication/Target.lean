@@ -118,8 +118,8 @@ def GaoSeparableMesh.degreeMass (z : GaoSeparableMesh.Vector) (d : ℕ) : ℕ :=
   ∑ q : GaoSeparableMesh.State, if GaoSeparableMesh.degree q = d then z q else 0
 
 def GaoSeparableMesh.domain (n : ℕ) : Finset GaoSeparableMesh.Vector :=
-  ((Finset.univ : Finset ((q : GaoSeparableMesh.State) →
-      Fin (n.choose (GaoSeparableMesh.degree q) + 1))).image
+  ((Fintype.piFinset fun q : GaoSeparableMesh.State =>
+      (Finset.univ : Finset (Fin (n.choose (GaoSeparableMesh.degree q) + 1)))).image
     (fun z q => (z q).val)).filter (fun z =>
       ∀ d : Fin 3, GaoSeparableMesh.degreeMass z d = n.choose d)
 

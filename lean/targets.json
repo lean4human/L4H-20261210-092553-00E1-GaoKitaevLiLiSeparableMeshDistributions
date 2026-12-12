@@ -24,6 +24,30 @@
           "value": "同一个有限递推给出十四类模式关于排列长度和出现次数的完整分布，并计入跨越可分排列两个块的出现。"
         }
       },
+      "review": {
+        "boundary_cases": "The source excludes size zero and both coefficients vanish there. At size one the signed terms vanish and the singleton vector alone contributes to the histogram. Counts beyond the number of pairs have empty literal fibers.",
+        "correspondence": {
+          "conclusion": "A single pair of signed histograms satisfies the stated step and returns every coefficient of the fourteen marginal distributions.",
+          "correspondence": "The displayed representative list, literal count, signed recurrence and readout correspond to the named Lean definitions and to the two obligations in the target proposition.",
+          "definitions": "The avoidance class is the class of nonempty permutations avoiding the two specified classical patterns. A mesh occurrence consists of an increasing pair whose shaded cells contain no other point.",
+          "hypotheses": "The fourteen masks are the first increasing panels of their respective frames. Both children of a recurrence cut have positive size and the recursive indices are smaller.",
+          "reviewer": "site-review-2UVQcWWWiChtY4nLYUicprJYotptqW3pt3Qe7tEFzOI",
+          "scope": "The theorem answers the source enumeration coefficient by coefficient for every natural size and count. The proof concerns separate marginal distributions.",
+          "source_statement": "The final sentence of Section Five asks for the remaining fourteen occurrence distributions, identified by blank references in the source tables."
+        },
+        "dependencies": "The paper gives mesh occurrences, separable avoidance and the symmetry reduction. The pinned Trureturing development gives signed cut factorization, finite marking-state transport and equality with the literal coefficient.",
+        "domains": "Lengths, occurrence counts and histogram entries are natural numbers. Masks are finite sets of position and value cell coordinates on the grid for two marks.",
+        "evidence": {
+          "audit_sha256": "72df35fef9ce610ea35ebf8a5a58436bcd107fad9dcba501564a9652516ca4f7",
+          "owner_pull_request": 2,
+          "proposal_sha256": "30fcc3ef2030ee0e8b555c991ba341cb169cecc47253c7cc8c6878653a4c9cf3"
+        },
+        "nonvacuity": "There are fourteen concrete masks, including the empty mask, and the one-point permutation contributes to the count-zero fiber for each of them.",
+        "preparer": "site-publication-5f67acc44b29da998804e0224aaed927ebc3c8c5",
+        "reviewer": "site-review-2UVQcWWWiChtY4nLYUicprJYotptqW3pt3Qe7tEFzOI",
+        "source_sha256": "4604e0a21f7da35af90076e5318ac4cb3f7b0018469be269c229c1f46366eb2b",
+        "target_digest": "9f660a4e88f853d4cf86c1094111e1982c210866bfcdf59ec7f791ed3f2089e1"
+      },
       "source": {
         "authors": [
           "Alice L. L. Gao",
@@ -37,7 +61,7 @@
         "revision": "5f67acc44b29da998804e0224aaed927ebc3c8c5",
         "sha256": "4604e0a21f7da35af90076e5318ac4cb3f7b0018469be269c229c1f46366eb2b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9f660a4e88f853d4cf86c1094111e1982c210866bfcdf59ec7f791ed3f2089e1"
     }
   }

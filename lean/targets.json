@@ -34,11 +34,11 @@
         "locator": "§5, p. 35, final sentence, “Enumerating the remaining 14 classes … remains an open problem.” The fourteen unreferenced frames are in Tables 3–5, pp. 11–13. The definitions are on pp. 2–3 and the choice of the representative is on p. 16 (§4).",
         "path": "README.md",
         "prior_credit": "Gao, Kitaev, Li and Li posed the fourteen enumerations in the cited version. The fixed TrureTuring theorem proves a finite coefficient recurrence for every increasing length-two mask on nonempty separable permutations. S105 also follows from the pointwise identity reported by Galehenbek et al. and the left-to-right-minimum series of Chen, Kitaev and Zhang. The pointwise identity is credited to Gao, Kitaev, Li and Zhanseitov’s alternating-permutation preprint.",
-        "revision": "4db7472369dc4ed982c4f82a3477a37661958159",
-        "sha256": "c16573e9b951f9624d9f5a325c3957b000bd7a120e764cdfa7b4d7fee5685048"
+        "revision": "5f67acc44b29da998804e0224aaed927ebc3c8c5",
+        "sha256": "4604e0a21f7da35af90076e5318ac4cb3f7b0018469be269c229c1f46366eb2b"
       },
       "state": "preparing",
-      "target_digest": "8caac788f27bd9de73810de2c9339ede8417d3bc0b029b66c909c4c9894faf07"
+      "target_digest": "9f660a4e88f853d4cf86c1094111e1982c210866bfcdf59ec7f791ed3f2089e1"
     }
   }
 }
